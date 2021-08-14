@@ -2,7 +2,7 @@ Welcome to the GDPglobal wiki!
 
 ## About:
 
-GDPglobal is a Single Pa Application data visualizer created in React. It currently shows financial data for over 200 nations around the world. 
+GDPglobal is a Single Page Application data visualizer created in React. It currently shows financial data for over 200 nations around the world. 
 
 ## Why was this app created?
 
