@@ -18,9 +18,11 @@ GDPglobal is currently being hosted on [gh-pages](https://pages.github.com/)
 
 ### Tech Stack
 
-* React for front end
-* Mapbox for data visualization and financial data
-* gh-pages for app deployment
+* **React** for front end
+* **Mapbox** for data visualization and financial data
+* **gh-pages** for app deployment
+* **Prettier** for code formatting
+* **Jest** for testing
 
 
 ### How to contribute
