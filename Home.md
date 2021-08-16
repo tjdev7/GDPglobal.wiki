@@ -22,7 +22,7 @@ GDPglobal is currently being hosted on [gh-pages](https://pages.github.com/)
 * **Mapbox** for data visualization and financial data
 * **gh-pages** for app deployment
 * **Prettier** for code formatting
-* **Jest** for testing
+* **React testing library, Lighthouse and Lighthouse-CI** for testing and app audits
 
 
 ### How to contribute
